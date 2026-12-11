@@ -56,7 +56,8 @@ form.failed .err{display:block}
 .mast{max-width:1120px;margin:0 auto;padding:20px 20px 0}
 .mast-top{display:flex;justify-content:space-between;border-bottom:1px solid var(--hair);padding-bottom:10px;color:var(--muted)}
 .name{margin-top:6px;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(64px,19vw,168px);line-height:.88;letter-spacing:-.04em;color:var(--candle)}
-.cover{padding-top:20px;padding-bottom:56px}
+.cover{padding-top:20px;padding-bottom:48px}
+section[id],form[id]{scroll-margin-top:16px}
 .hero-photo{flex:1 1 320px;max-width:520px;position:relative}
 .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
 .tag{position:absolute;left:12px;bottom:12px;background:var(--aqua);color:var(--bordeaux);font:italic 20px "Instrument Serif",Georgia,serif;padding:4px 12px}
@@ -77,6 +78,13 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
 .ticket b{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:20px}
 .claims p{padding:16px 0;border-bottom:1px solid var(--burgundy);font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:24px;line-height:1.15}
 .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--hair);padding-top:18px;font-size:14px}
+.do{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 32px}
+.do article{border-top:1px solid var(--hair);padding:22px 0 26px;display:flex;flex-direction:column;gap:10px}
+.do .n{font-size:34px;line-height:1}
+.do h3{margin:0;font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:26px;line-height:1.05;letter-spacing:-.01em;color:var(--candle)}
+.do p{font-size:17px}
+.do a{font-weight:600;text-underline-offset:5px;margin-top:auto}
+.do a::after{content:" \2192"}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -94,21 +102,27 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
     <p class="tag">Hi. It's me.</p>
   </div>
   <div class="col" style="gap:20px">
+    <p class="label aqua">Tessa Adams · AI for humans</p>
     <h1>AI, explained like a <span class="it aqua">human.</span></h1>
-    <p>I taught myself AI, so I explain it the way I wish someone had explained it to me: plain words, no hype, and nobody made to feel behind.</p>
-    <ul class="issue">
-      <li class="label aqua" style="font:600 11px Inter,sans-serif;letter-spacing:.12em">In this issue</li>
-      <li>What an AI agent actually does</li>
-      <li>The one thing to never paste into a chatbot</li>
-      <li>A live session for the AI-curious <i>and</i> the AI-terrified</li>
-      <li>How I almost lost everything this year</li>
-    </ul>
+    <p>I'm the co-founder and CEO of Blob AI, the private AI that never sells, shares or trains on what you tell it. I build AI agents for founders and family offices. And I taught myself all of it, so I explain it the way I wish someone had explained it to me.</p>
+    <p class="label" style="color:var(--muted);line-height:1.6;border-top:1px solid var(--hair);padding-top:14px">Co-founder &amp; CEO, Blob AI · AI agent builder · Pilot · NYC / LA</p>
     <div class="ctas">
       <a class="btn" href="#explain" style="background:var(--aqua);color:var(--bordeaux)">Learn the basics</a>
-      <a href="#waitlist" style="color:var(--candle);font-weight:600;text-underline-offset:5px">Join the waitlist</a>
+      <a class="btn" href="#blob" style="border:2px solid var(--candle);color:var(--candle);padding:14px 20px">Meet Blob</a>
+      <a href="#work-form" style="color:var(--candle);font-weight:600;text-underline-offset:5px;padding:12px 0">Work with me</a>
     </div>
   </div>
 </section>
+
+<section class="wrap" aria-labelledby="do-h" style="padding-top:0">
+  <h2 id="do-h" class="label aqua" style="margin-bottom:18px">What I do</h2>
+  <div class="do">
+    <article><p class="it aqua n">01</p><h3>I explain it.</h3><p>Plain-English AI, one question a week, on here and on Instagram. No jargon, no "you're already behind."</p><a href="#explain">The series</a></article>
+    <article><p class="it aqua n">02</p><h3>I'm building Blob.</h3><p>The private AI I co-founded. What you tell it is never sold, shared or trained on.</p><a href="https://heyblob.com">heyblob.com</a></article>
+    <article><p class="it aqua n">03</p><h3>I build it for you.</h3><p>AI agents for founders, operators and family offices that take real work off your plate.</p><a href="#work-form">Tell me what's eating your week</a></article>
+  </div>
+</section>
+
 
 <section style="background:var(--candle)" class="on-light" aria-labelledby="note-h">
   <div class="wrap row" style="align-items:center">
@@ -138,7 +152,6 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
       <figcaption>Explaining AI to my mug. It got it.</figcaption>
     </figure>
   </div>
-  <!-- NEW EXPLAINER EACH WEEK: copy one <li> below, paste it before the "New one every week" line, bump the number. -->
   <ol class="qa">
     <li><span class="n" aria-hidden="true">01</span><div><h3>What's a Claude skill?</h3><p>You teach your AI how to do something once, and it remembers. Think of a recipe card it pulls out whenever that job comes up, so you stop explaining the same thing every time.</p></div></li>
     <li><span class="n" aria-hidden="true">02</span><div><h3>What's an AI agent?</h3><p>AI that doesn't just answer, it does. You give it a goal, it works through the steps, and it only uses the tools you've said it can use.</p></div></li>
@@ -157,7 +170,6 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
       </div>
       <a class="btn" href="https://www.instagram.com/tessaeadams/" style="background:var(--aqua);color:var(--bordeaux)">Follow @tessaeadams</a>
     </div>
-    <!-- LATEST REELS: put a reel or post link in each data-ig attribute. Empty ones stay hidden. -->
     <div class="ig-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;align-items:start">
       <div class="ig" data-ig=""></div>
       <div class="ig" data-ig=""></div>
@@ -207,7 +219,7 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
   </div>
 </section>
 
-<section style="background:var(--blush)" class="on-light" aria-labelledby="blob-h">
+<section id="blob" style="background:var(--blush)" class="on-light" aria-labelledby="blob-h">
   <div class="wrap narrow" style="display:flex;flex-direction:column;gap:18px">
     <p class="label" style="color:var(--burgundy)">What I'm building</p>
     <h2 class="display" id="blob-h" style="color:var(--bordeaux)">Meet <span class="it" style="color:var(--burgundy)">Blob.</span></h2>
@@ -229,7 +241,7 @@ h1{font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:clamp(44px,8vw
       <p>I build AI agents for founders, operators and family offices: the kind that take real work off your plate, not the kind that just make a nice demo. Tell me what's eating your week.</p>
       <img src="/img/work.jpg" width="900" height="1200" loading="lazy" alt="Tessa smiling, looking off to the side" style="width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover">
     </div>
-    <form name="work-with-me" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" class="col js-form" style="border:1px solid var(--muted);color:var(--candle);align-self:flex-start">
+    <form id="work-form" name="work-with-me" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" class="col js-form" style="border:1px solid var(--muted);color:var(--candle);align-self:flex-start">
       <input type="hidden" name="form-name" value="work-with-me">
       <input type="hidden" name="subject" value="New work-with-me inquiry">
       <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
